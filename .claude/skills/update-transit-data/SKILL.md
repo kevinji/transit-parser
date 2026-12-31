@@ -25,12 +25,14 @@ Run `download_data.py <mode>` for each mode. `nyc-subway` is slow, so run it in 
 background; it reuses turnstile files that were already downloaded. Run the others while
 it works.
 
-### BART is behind a Cloudflare challenge
+### If bart.gov blocks the script
 
-bart.gov answers every scripted request, including the file links, with a Cloudflare
-challenge (403 with `cf-mitigated: challenge`), so `download_data.py bart` fails. Don't
-try to get around the challenge. Go through the user's Chrome instead, where the page loads
-normally:
+Run `download_data.py bart` like the other modes first. bart.gov sits behind Cloudflare,
+which has sometimes answered every scripted request, including the file links, with a
+challenge (403 with `cf-mitigated: challenge`), possibly depending on where the user
+is. Only if the script fails that way,
+download the files through the user's Chrome instead, where the page loads normally.
+Don't try to get around the challenge.
 
 1. Open https://www.bart.gov/about/reports/ridership in a new tab with the Claude in
    Chrome tools, and list the files with `javascript_tool`:

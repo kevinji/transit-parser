@@ -12,5 +12,5 @@ devenv shell -- uv run --locked python <script> <mode>
 
 To fetch new data, regenerate the charts, upload to R2, and commit, load the
 `update-transit-data` skill (`.claude/skills/update-transit-data/SKILL.md`). It covers
-the whole workflow, including downloading BART through Chrome because bart.gov blocks
-scripts.
+the whole workflow, including a fallback for when bart.gov blocks the BART download
+script.
