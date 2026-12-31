@@ -11,6 +11,16 @@ python download_data.py nyc-subway
 python generate_data.py nyc-subway
 ```
 
+Both scripts take an agency as their argument:
+
+| Argument          | Agency                                     |
+| ----------------- | ------------------------------------------ |
+| `bart`            | BART (Bay Area Rapid Transit)              |
+| `dc-metro`        | WMATA Metrorail (Washington, D.C.)         |
+| `link-light-rail` | Sound Transit Link light rail (Seattle)    |
+| `muni`            | SFMTA Muni (San Francisco)                 |
+| `nyc-subway`      | MTA New York City Subway                   |
+
 The downloaded data is laid out as:
 
 - `original/`: files as downloaded from each agency, zstd-compressed.
